@@ -2,7 +2,12 @@
   <img src="web/public/favicon.svg" width="96" alt="Vocat">
 </p>
 
-<h1 align="center">VoCat</h1>
+<h1 align="center">wwan-mac (VoCat macOS Port)</h1>
+
+> [!NOTE]
+> 本项目基于开源项目 **[MengMengCode/VoCat](https://github.com/MengMengCode/VoCat)** 进行移植与二次开发，在保留上游全部功能的基础上增加了**原生 macOS（Darwin）支持**（`libusb` 纯用户态 AT 通道、`utun` 用户态 VoWiFi ESP 隧道、`/usr/sbin/setkey` `ipsec-3gpp` 安全关联）。详细编译与运行方式见 [docs/README.macos.md](docs/README.macos.md)。
+>
+> This repository is a native macOS port based on **[MengMengCode/VoCat](https://github.com/MengMengCode/VoCat)**. All credit for the core VoCat architecture, web UI, VoWiFi/IMS stack, and eSIM engine belongs to the upstream VoCat authors. See [docs/README.macos.md](docs/README.macos.md) for macOS build and usage instructions.
 
 <p align="center">
   <img alt="Go" src="https://img.shields.io/badge/Go-1.25-00ADD8?style=flat-square&logo=go&logoColor=white">

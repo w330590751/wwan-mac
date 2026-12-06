@@ -1,6 +1,6 @@
-# VoCat on macOS (Native, No Linux VM)
+# wwan-mac — VoCat 原生 macOS 移植版
 
-原生 macOS 移植版（已在 macOS 15 x86_64 + Sierra Wireless EM7430 + XESIM 实测打通完整 VoWiFi 注册与 IMS 短信）。
+> 本项目基于开源项目 **[MengMengCode/VoCat](https://github.com/MengMengCode/VoCat)** 移植而来，为其增加了原生 macOS（Darwin）支持，无需 Linux 虚拟机即可在 macOS 上运行完整 VoCat（已在 macOS 15 x86_64 + Sierra Wireless EM7430 + XESIM 实测打通完整 VoWiFi 注册与 IMS 短信）。
 
 ## macOS 原生适配层
 
