@@ -45,6 +45,7 @@ build/*.py
 *.md
 !README.md
 !docs/**/*.md
+!macos-menubar/README.md
 *.txt
 build/lists/
 
